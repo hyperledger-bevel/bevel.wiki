@@ -18,18 +18,19 @@ Legend of annotations:
 - :heavy_check_mark: Hyperledger Indy network provisioning
 - :heavy_check_mark: Quorum network provisioning
 - :runner: Besu network provisioning
-- :runner: Support for Fabric v2.0
-- :pushpin: Support for Corda Enterprise Version
+- :runner: Support for Hyperledger Fabric v2.0
+- :pushpin: Support for R3 Corda Enterprise Version
 - :pushpin: Key storage and management
-- :hand: Sawtooth network provisioning
+- :hand: Hyperledger Sawtooth network provisioning
 - :hand: Implementing couch DB
 
 ## Application
 - :pushpin: Quorum supplychain application integration
 - :muscle: Hyperledger Indy reference application
+- :muscle: Hyperledger Besu reference application
 
 ## Architecture
 - :pushpin: Besu architecture blueprint
-- :pushpin: Corda Enterprise Version architecture blueprint
+- :pushpin: R3 Corda Enterprise Version architecture blueprint
 - :muscle: Couch DB architecture blueprint
  
