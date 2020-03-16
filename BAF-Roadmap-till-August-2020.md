@@ -2,7 +2,7 @@ Legend of annotations:
 
 | Mark | Description |
 | ------------- | ------------- |
-| :pushpin: | work not started |
+| :pushpin: | work to do |
 | :heavy_check_mark: | work completed |
 | :runner: | on-going work |
 | :muscle: | stretch goal |
