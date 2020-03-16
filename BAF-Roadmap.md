@@ -2,8 +2,8 @@ Legend of annotations:
 
 | Mark | Description |
 | ------------- | ------------- |
-| :bullet: | work not started |
-| :check mark: | work completed |
+| :pushpin: | work not started |
+| :heavy_check_mark: | work completed |
 | :runner: | on-going work |
 | :muscle: | stretch goal |
 | :hand: | on hold |
@@ -11,20 +11,20 @@ Legend of annotations:
 ## Blockchain automation framework roadmap for the release v0.5 and v0.6 broadly covers the following
 
 ## Platforms
-- :check mark: Hyperledger Indy network provisioning
-- :check mark: Quorum network provisioning
+- :heavy_check_mark: Hyperledger Indy network provisioning
+- :heavy_check_mark: Quorum network provisioning
 - :runner: Besu network provisioning
-- :bullet: Support for Corda Enterprise Version
-- :bullet: Key storage and management
+- :pushpin: Support for Corda Enterprise Version
+- :pushpin: Key storage and management
 - :hand: Sawtooth network provisioning
 - :hand: Implementing couch DB
 
 ## Application
-- :bullet: Quorum supplychain application integration
+- :pushpin: Quorum supplychain application integration
 - :muscle: Hyperledger Indy reference application
 
 ## Architecture
-- :bullet: Besu architecture blueprint
-- :bullet: Corda Enterprise Version architecture blueprint
+- :pushpin: Besu architecture blueprint
+- :pushpin: Corda Enterprise Version architecture blueprint
 - :muscle: Couch DB architecture blueprint
  
