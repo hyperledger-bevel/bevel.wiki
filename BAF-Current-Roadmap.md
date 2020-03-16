@@ -20,7 +20,7 @@ Legend of annotations:
 - :runner: Besu network provisioning
 - :runner: Support for Hyperledger Fabric v2.0
 - :pushpin: Support for R3 Corda Enterprise Version
-- :pushpin: Key storage and management
+- :runner: Key storage and management
 - :hand: Hyperledger Sawtooth network provisioning
 - :hand: Implementing couch DB
 
