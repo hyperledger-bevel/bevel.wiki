@@ -11,7 +11,7 @@ Legend of annotations:
 ## Blockchain automation framework roadmap for the release v0.5 and v0.6 broadly covers the following
 
 ## General
-- :runner: Minikube support for existing platforms
+- :heavy_check_mark: Minikube support for existing platforms
 - :runner: Improve the existing `readthedocs` documentations
 
 ## Platforms
