@@ -6,7 +6,7 @@ Welcome to **Blockchain Automation framework** - open-source under Hyperledgerla
 |----------------------------|----------------------------------|----------------------|---------------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/roadmap.png]] |
 | [About BAF](https://blockchain-automation-framework.readthedocs.io/en/latest/index.html) | [Contributing](https://blockchain-automation-framework.readthedocs.io/en/latest/contributing.html) | [Setup Guide](https://blockchain-automation-framework.readthedocs.io/en/latest/gettingstarted.html) |[Roadmap](https://blockchain-automation-framework.readthedocs.io/en/latest/roadmap.html)|
-| Introducing BAF - What it does and table of contents | How to contribute | A step-by-step guide to running BAF | BAF current Roadmap |
+| Introducing BAF | How to contribute | A step-by-step guide to running BAF | BAF current Roadmap |
 
 ## Questions or need help?
 
