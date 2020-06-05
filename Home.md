@@ -13,4 +13,4 @@ Welcome to **Blockchain Automation framework** - open-source under Hyperledgerla
 
 ## Questions or need help?
 
-Check out our [Rocker Chat](https://chat.hyperledger.org/channel/blockchain-automation-framework) for getting in touch with us or ask for help.
+Check out our [Rocker Chat](https://chat.hyperledger.org/channel/blockchain-automation-framework) for getting in touch with us.
