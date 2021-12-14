@@ -1,13 +1,13 @@
-Welcome to **Blockchain Automation framework** - open-source under Hyperledgerlabs, BAF provides a consistent means by which developers can deploy production-ready distributed networks across public and private cloud providers.
+Welcome to **Hyperledger Bevel** Wiki. Bevel provides a consistent means by which developers can deploy production-ready distributed networks across public and private cloud providers.
 
 ## Quick navigation
 
-| About BAF             | Contribution            | Setup Guide          | Roadmap   |
+| About Bevel             | Contribution            | Setup Guide          | Roadmap   |
 |----------------------------|----------------------------------|----------------------|---------------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/roadmap.png]] |
-| [About BAF](https://blockchain-automation-framework.readthedocs.io/en/latest/index.html) | [Contributing](https://blockchain-automation-framework.readthedocs.io/en/latest/contributing.html) | [Setup Guide](https://blockchain-automation-framework.readthedocs.io/en/latest/gettingstarted.html) |[Roadmap](https://blockchain-automation-framework.readthedocs.io/en/latest/roadmap.html)|
-| Introducing BAF - What is the Blockchain Automation Framework | How to contribute and Pull request Process | Getting started - Prerequisite and Deployment  | BAF current Roadmap |
+| [About Bevel](https://hyperledger-bevel.readthedocs.io/en/latest/index.html) | [Contributing](https://hyperledger-bevel.readthedocs.io/en/latest/contributing.html) | [Setup Guide](https://hyperledger-bevel.readthedocs.io/en/latest/gettingstarted.html) |[Roadmap](https://hyperledger-bevel.readthedocs.io/en/latest/roadmap.html)|
+| Introducing Bevel - What is Hyperledger Bevel | How to contribute and Pull request Process | Getting started - Prerequisite and Deployment  | Bevel current Roadmap |
 
 ## Questions or need help?
 
-Check out our [Rocket Chat](https://chat.hyperledger.org/channel/blockchain-automation-framework) for getting in touch with us.
+Check out our [Rocket Chat](https://chat.hyperledger.org/channel/bevel) for getting in touch with us.
