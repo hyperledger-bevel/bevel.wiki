@@ -10,4 +10,4 @@ Welcome to **Hyperledger Bevel** Wiki. Bevel provides a consistent means by whic
 
 ## Questions or need help?
 
-Check out our [Rocket Chat](https://chat.hyperledger.org/channel/bevel) for getting in touch with us.
+Check out our [Discord](https://wiki.hyperledger.org/display/HYP/Our+chat+service) for getting in touch with us.
