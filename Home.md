@@ -5,7 +5,7 @@ Welcome to **Hyperledger Bevel** Wiki. Bevel provides a consistent means by whic
 | About Bevel             | Contribution            | Setup Guide          | Roadmap   |
 |----------------------------|----------------------------------|----------------------|---------------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/roadmap.png]] |
-| [About Bevel](https://hyperledger-bevel.readthedocs.io/en/latest/index.html) | [Contributing](https://hyperledger-bevel.readthedocs.io/en/latest/contributing.html) | [Setup Guide](https://hyperledger-bevel.readthedocs.io/en/latest/gettingstarted.html) |[Roadmap](https://hyperledger-bevel.readthedocs.io/en/latest/roadmap.html)|
+| [About Bevel](https://hyperledger-bevel.readthedocs.io/en/latest/index.html) | [Contributing](https://hyperledger-bevel.readthedocs.io/en/latest/contributing/how-to-contribute/) | [Setup Guide](https://hyperledger-bevel.readthedocs.io/en/latest/getting-started/prerequisites/) |[Roadmap](https://hyperledger-bevel.readthedocs.io/en/latest/references/roadmap/)|
 | Introducing Bevel - What is Hyperledger Bevel | How to contribute and Pull request Process | Getting started - Prerequisite and Deployment  | Bevel current Roadmap |
 
 ## Questions or need help?
